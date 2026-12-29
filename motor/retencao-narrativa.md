@@ -51,7 +51,7 @@ O motor alterna de propósito entre:
 - colagens de papel;
 - parallax;
 - motion graphics;
-- cenas cinematográficas geradas por IA;
+- cenas cinematográficas geradas por IA, só em aberturas e viradas (ver [pre-producao-visual](pre-producao-visual.md));
 - mudanças de trilha sonora;
 - momentos de silêncio.
 

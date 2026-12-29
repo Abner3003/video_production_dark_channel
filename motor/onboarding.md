@@ -16,6 +16,10 @@ Entreviste de forma progressiva. Faça **uma pergunta por vez**, espere a respos
 4. **Formato.** "Qual é a duração típica de um episódio?"
 5. **Público e idioma.** "Para quem o canal fala e em qual idioma?"
 6. **Postura editorial.** "O que o canal nunca faz?"
+7. **Modelo de imagem.** "Qual modelo de geração de imagem você usa para este canal? Se não tiver um modelo específico, responda 'não tenho modelo específico'."
+8. **Modelo de vídeo.** "Qual modelo de geração de vídeo você usa para este canal? Se não tiver um modelo específico, responda 'não tenho modelo específico'."
+
+Nas perguntas 7 e 8, a opção "não tenho modelo específico" é válida e não deve ser trocada por um modelo sugerido. Nunca assumir um modelo que o usuário não informou.
 
 Só avance para a pergunta seguinte depois de salvar a resposta anterior.
 
@@ -23,6 +27,7 @@ Só avance para a pergunta seguinte depois de salvar a resposta anterior.
 
 - Criar `canais/<slug>.md` a partir de `canais/_modelo.md`, com o slug em minúsculas e sem acentos.
 - Preencher as seções de identidade com as respostas.
+- Preencher a seção "Recursos de geração" com os modelos de imagem e de vídeo, ou com "não tenho modelo específico".
 - Deixar os campos de referência visual e de aplicação do motor em branco. Eles serão preenchidos quando houver quadros e exemplos aprovados.
 - Registrar a data no registro de mudanças.
 

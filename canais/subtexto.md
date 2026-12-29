@@ -24,15 +24,12 @@ Refletir sobre o que está nas entrelinhas da cultura nerd e pop, explorando cur
 - **Narração:** voz única, reflexiva e direta, que cita uma fonte (Pascal) e segue o raciocínio em blocos curtos.
 - **O que se aplica ao Subtexto:** ritmo de ensaio narrado e transições limpas. Não copiar trechos de obras de terceiros sem licença.
 
-### Referência 2: pendente
-
-### Referência 3: pendente
-
 ## Aplicação do motor
 
 - Imagem:
 - Som:
-- Movimento:
+- Movimento: alto, com curva de movimento padrão (ver [movimento-de-cameras](../motor/movimento-de-cameras.md)).
+- Nível de animação: alto (referência: vídeo de dicas de edição analisado em 2026-12-29: mapas animados, colagens em movimento e destaque de palavras no momento da fala).
 - Cor:
 - Tipografia:
 - Animação de recortes (opcional): nenhuma, pontual ou frequente. Ver [animacao-recortes](../motor/animacao-recortes.md).

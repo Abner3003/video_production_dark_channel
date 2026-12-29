@@ -10,6 +10,8 @@ Movimento aplicado a uma imagem estática (foto, mapa, ilustração, documento) 
 
 Movimento lento e contínuo sobre imagens estáticas: aproximação (zoom in), afastamento (zoom out) ou deslocamento lateral ou vertical (pan).
 
+Curva padrão de aceleração, para o movimento começar e terminar suave: cubic-bezier(.82, 0, .3, 1). Usar a mesma curva em todo o canal, salvo quando o bloco pedir outra intenção.
+
 ### Quando usar
 
 Sobre mapas, ilustrações, documentos, fotos de arquivo e qualquer imagem que precise ficar na tela por um tempo sem parecer parada.

@@ -62,4 +62,6 @@ A ordem é fixa: o roteiro não começa antes da narrativa devolver a estrutura 
 
 - Mudanças em regras e exemplos devem ser registradas no GitHub, para que o padrão evolua com cada canal.
 - Chaves, senhas e outros segredos nunca entram em nenhum arquivo desta skill.
+- Skills, plugins e ferramentas de terceiros só são instalados depois de revisar a origem: repositório conhecido, autoria, histórico e o que o código faz. Não instalar a partir de link de descrição de vídeo ou de site desconhecido sem essa checagem.
+- Ao estudar vídeos de referência, analisar a estrutura (ritmo, gancho, virada, função de cada bloco) e nunca copiar o texto ou a narração de terceiros.
 - Em automação (N8N ou outra), cada etapa lê e grava arquivos estruturados, para que a seguinte leia o mesmo resultado.

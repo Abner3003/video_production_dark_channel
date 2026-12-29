@@ -14,6 +14,14 @@ Ao levantar material para um tema, antes de escrever qualquer afirmação factua
 
 A credibilidade do canal depende de a informação ter origem conhecida. Uma afirmação sem fonte, ou com fonte fraca, derruba a confiança do público e pode causar problemas com o conteúdo.
 
+### Imagens reais
+
+Preferir imagens reais a geradas quando elas servem à cena, como imagens de satélite (por exemplo, NASA Earth Observatory) e arquivos abertos (por exemplo, archive.org). Antes de usar cada imagem:
+
+- conferir a licença de uso comercial e o texto exigido de crédito;
+- registrar o autor, a licença e a origem no registro de referências, e incluir o crédito nos créditos do vídeo;
+- não presumir que "pode ser usada" sem olhar a licença específica da imagem.
+
 ## Critérios de confiabilidade
 
 Avaliar cada fonte por:

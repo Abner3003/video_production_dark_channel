@@ -19,6 +19,7 @@ A montagem decide o ritmo. Um corte no momento certo reforça a frase; um corte 
 - **Respiro:** um plano mais longo ou silencioso depois de uma informação pesada.
 - **Sobreposição (J e L cuts):** o áudio de um plano começa antes ou termina depois da imagem, para suavizar a passagem.
 - **Corte por ação:** o corte acompanha um movimento contínuo, para que o olho não perca o ponto.
+- **Narração primeiro:** a montagem começa depois que a narração de cada bloco está gerada e medida. A duração de cada plano e o ponto de cada troca vêm do áudio, não de um tempo escolhido antes. Assim, quando a narração cita um lugar ou um fato, a imagem certa já entra nesse momento.
 
 ## Quando evitar
 

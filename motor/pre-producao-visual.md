@@ -33,6 +33,9 @@ Uma lista de planos, em ordem, com estes campos:
 ## Regras de base
 
 - **Elaboração sob medida:** cena gerada ou complexa só para aberturas e grandes viradas. Marcar esses planos como elaborados e conferir a regra.
+- **Alternância de recursos:** a lista alterna entre recursos sem geração (Ken Burns, mapas animados, colagens de papel, parallax, motion graphics, capturas licenciadas e silêncio) e recursos gerados. Geração de imagem ou vídeo só entra quando nenhum recurso sem geração serve à cena, e fica restrita às aberturas e viradas. Isso também é a estratégia de economia: a geração não é o padrão do episódio. Em canal de nível de animação alto, a maior parte dos planos usa animação sobre recursos sem geração (mapas, colagens, texto cinético), e a economia continua vindo de não gerar.
+- **Modelo do canal:** usar o modelo de imagem ou de vídeo registrado no arquivo do canal. Se o canal marcar "não tenho modelo específico", o plano registra "gerar com ferramenta a definir" e não assume modelo nenhum.
+- **Revisão de custo:** antes de aprovar a lista, contar os planos gerados e conferir se a quantidade é a que o usuário aceitou para o episódio.
 - **Sem repetição literal:** o plano não repete o que a narração diz palavra por palavra.
 - **Recurso antes de produção:** se um plano pede um recurso que o canal não tem, a lista marca o problema em vez de improvisar.
 
