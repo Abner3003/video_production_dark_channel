@@ -43,7 +43,7 @@ Refletir sobre o que está nas entrelinhas da cultura nerd e pop, explorando cur
 ## Aplicação do motor
 
 - Imagem:
-- Som:
+- Som: narração por Edge TTS, voz `pt-BR-AntonioNeural` (masculina, para documentário), ritmo -5%. Narração em primeiro plano, trilha abaixo da voz.
 - Movimento: alto, com curva de movimento padrão (ver [movimento-de-cameras](../motor/movimento-de-cameras.md)).
 - Nível de animação: alto (referência: vídeo de dicas de edição analisado em 2026-12-29: mapas animados, colagens em movimento e destaque de palavras no momento da fala).
 - Cor:

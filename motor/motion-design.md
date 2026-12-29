@@ -19,6 +19,8 @@ Texto e gráfico na tela ajudam a fixar nomes, datas, números e relações. Em 
 
 - **Consistência:** mesmo estilo de lower third, legenda e gráfico em todo o canal.
 - **Sem sobrecarga:** um elemento gráfico principal por vez.
+- **Legenda de destaque:** para frase de impacto ou conceito central, a legenda sai do rodapé e ocupa o centro do quadro. Texto em caixa alta, sans-serif em negrito, com fundo escurecido atrás. As palavras-chave recebem uma faixa de cor com degradê (por exemplo, roxo para azul) e aparecem no momento em que são faladas. Usar só nos pontos de ênfase marcados no roteiro, algumas vezes por vídeo. Nas demais falas, a legenda segue o padrão do canal, discreta e no rodapé.
+- **Imagem de fundo da legenda de destaque:** precisa ser de uso licenciado ou própria. Não reaproveitar cenas de filmes ou séries como fundo, mesmo escurecidas, como no exemplo de referência com crédito de estúdio no rodapé.
 - **Estilo documental (opcional):** só entra se a identidade do canal pedir. Recursos possíveis: fotos em preto e branco com borda branca, como recorte; papel amassado ou colagem como fundo; destaque da palavra-chave no momento em que ela é falada. Taxa de quadros reduzida nos elementos de papel (cerca de 14 fps) é uma escolha de estilo, não um erro, e deve ser registrada como tal no arquivo do canal.
 
 ## Níveis de animação
