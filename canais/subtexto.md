@@ -24,6 +24,22 @@ Refletir sobre o que está nas entrelinhas da cultura nerd e pop, explorando cur
 - **Narração:** voz única, reflexiva e direta, que cita uma fonte (Pascal) e segue o raciocínio em blocos curtos.
 - **O que se aplica ao Subtexto:** ritmo de ensaio narrado e transições limpas. Não copiar trechos de obras de terceiros sem licença.
 
+### Referência 2: "Quem foi Kratos? - Entenda a história do Fantasma de Esparta" (Fatos Desconhecidos), https://www.youtube.com/watch?v=aptAs57fIeQ
+
+- **Visual:** apresentador em cenário temático, falando para a câmera, intercalado com cenas animadas e cinematográficas em tons quentes, com fumaça e partículas.
+- **Som:** narração em português, em primeiro plano.
+- **Narração:** explicativa, direta, com blocos curtos.
+- **Limite da análise:** 100 quadros para 14 min, cobertura esparsa. Transcrição de captions automáticos, interrompida em 02:36 no relatório. Ritmo de cortes não confirmado.
+- **O que se aplica ao Subtexto:** cenas animadas e cinematográficas em trechos-chave, com narração em primeiro plano.
+
+### Referência 3: "Kratos: Ele realmente existe na Mitologia Grega?" (Foca na História), https://www.youtube.com/watch?v=V-DWh2DLGQE
+
+- **Visual:** ilustração em estilo de quadrinhos, com painéis coloridos, linhas de tinta e close em quadros; transições em fade para preto.
+- **Som:** narração em inglês (legendas automáticas em inglês; o relatório não confirmou a voz).
+- **Narração:** voz única, com frases curtas.
+- **Limite da análise:** 5 quadros revisados, um deles preto. Cobertura visual limitada.
+- **O que se aplica ao Subtexto:** painéis e transições em fade para escurecer a passagem entre blocos. Não copiar ilustrações de terceiros.
+
 ## Aplicação do motor
 
 - Imagem:
@@ -37,3 +53,4 @@ Refletir sobre o que está nas entrelinhas da cultura nerd e pop, explorando cur
 ## Registro de mudanças
 
 - 2026-12-29: primeira versão.
+- 2026-12-29: referências 2 e 3 registradas. Decisão para o episódio sobre Kratos: documentário cinematográfico e narrado, com narração em primeiro plano e cenas animadas em trechos-chave.
